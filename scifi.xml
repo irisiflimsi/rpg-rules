@@ -605,7 +605,7 @@
           <p>
             Only 1- or 2-handed guns are possible.  BEP equals muzzle
             velocity (m/s) times slug weight (kg), while BEP
-            equals 6 times the gun weight.
+            equals 9 times the gun weight.
           </p>
           <p>
             Energy weapons called <em>Blasters</em> can be customized
@@ -707,7 +707,7 @@
           </tr>
           <tr>
             <td>Light Gun</td>
-            <td>1kg</td>
+            <td>0.7kg</td>
             <td>1</td>
             <td>6</td>
             <td>+5</td>
@@ -717,7 +717,7 @@
           </tr>
           <tr>
             <td>Heavy Gun</td>
-            <td>3kg</td>
+            <td>2kg</td>
             <td>1</td>
             <td>18</td>
             <td>+8</td>
@@ -727,7 +727,7 @@
           </tr>
           <tr>
             <td>Heavy Gun, redux</td>
-            <td>2kg</td>
+            <td>1.5kg</td>
             <td>1</td>
             <td>12</td>
             <td>+8</td>
@@ -737,7 +737,7 @@
           </tr>
           <tr>
             <td>Light Rifle</td>
-            <td>4kg</td>
+            <td>2.7kg</td>
             <td>2</td>
             <td>24</td>
             <td>+15</td>
@@ -747,7 +747,7 @@
           </tr>
           <tr>
             <td>Light Rifle, redux</td>
-            <td>2.5kg</td>
+            <td>2kg</td>
             <td>2</td>
             <td>16</td>
             <td>+15</td>
@@ -757,7 +757,7 @@
           </tr>
           <tr>
             <td>Heavy Rifle</td>
-            <td>6.5kg</td>
+            <td>4.5kg</td>
             <td>2</td>
             <td>40</td>
             <td>+18</td>
@@ -767,7 +767,7 @@
           </tr>
           <tr>
             <td>Mounted Machine Gun</td>
-            <td>25kg</td>
+            <td>17.5kg</td>
             <td>2</td>
             <td>150</td>
             <td>+18</td>
