@@ -177,6 +177,14 @@
           resolution.
         </p>
         <p>
+          Such choices are particularly important when deciding upon
+          combat options with opponents much larger than humans,
+          e.g. groups or ships.  The text is written with personal
+          combat in mind, but apply common sense.  For instance,
+          bloodloss will mean energy leackage, but suffocation for a
+          space ship is meaningless.
+        </p>
+        <p>
           It is possible to quickly resolve a 1:1 combat by an
           opposing roll as explained in the basic rules.  All of the
           below rules are optional in that sense.
@@ -281,6 +289,55 @@
           the wound dimension.  Wounds only apply if positive.  Wounds
           are penalties for the receipient on all of his tasks.  The
           attacker can use trajectories.
+        </p>
+        <p>
+          The effects of BEP depends on the size and structure of the
+          entity attacked.  For a reasonably efficient entity
+          (e.g. not one that is obese), this is calculated at 100
+          divided by it weight in kilograms.  To reduce calculations,
+          use these steps.
+        </p>
+        <p>
+          <em>1 - 10 kg</em>: -10 / BEP point.
+        </p>
+        <p>
+          <em>11 - 100 kg</em>: -1 / BEP point.
+        </p>
+        <p>
+          <em>101 - 1000 kg</em>: -1 / 10 BEP points.
+        </p>
+        <p>
+          <em>1 - 10 T</em>: -1 / 100 BEP points.
+        </p>
+        <p>
+          <em>11 - 100 T</em>: -1 / kBEP point.
+        </p>
+        <p>
+          Since the step differences are quite steep, it might be
+          advisable to use the continuous formula, when calculations
+          are not an issue.  The upper bound is the fix point:
+          <em>penalty</em> per BEP point equals 100 divided by
+          <em>weight</em> in kg.
+        </p>
+        <p>
+          For descriptive purposes, wounds are called <em>Minor</em>,
+          <em>Serious</em>, <em>Grievous</em>,
+          <em>Incapacitating</em>, and <em>Destroyed</em> in steps of
+          5 wound points.  Also see <a
+          href="#co-blood"><em>Bloodloss</em></a> and <a
+          href="#co-rise"><em>Side Effects</em></a>.  Bloodloss
+          affects the whole system.
+        </p>
+        <p>
+          <em>Incapacitating:</em> The system affected cannot be used
+          but still be healed.  This effects stays as long as the
+          wound is beyond 15 points.
+        </p>
+        <p>
+          <em>Destroyed:</em> The system affected lost its integrity
+          and cannot be healed.  For living beings this means
+          amputation, disembowling, or similar gruesome damage.  This
+          usually implies immediate death.
         </p>
         <h5 id="co-engage">Engagement</h5>
         <p>
@@ -388,26 +445,11 @@
         <p>
           Body distribution is ruled as 10% Head, 20% Arms 30% Legs,
           and 40% Torso. Legs are considered &#8220;star-shaped&#8221;
-          for the purpose of aiming. For descriptive purposes, wounds
-          are called <em>Minor</em>, <em>Serious</em>,
-          <em>Grievous</em>, <em>Incapacitating</em>, and
-          <em>Destroyed</em> in steps of 5 wound points.  Also see <a
-          href="#co-blood"><em>Bloodloss</em></a> and <a
-          href="#co-rise"><em>Side Effects</em></a>.  Bloodloss
-          affects the whole system.
+          for the purpose of aiming.
         </p>
         <p>
           Depending on application treat 5% = 1/16 = 6.25%, 10% = 1/8
           = 12.5%, 20% = 1/4 = 25%, 30% = 3/8 = 32.5%, and 50% = 1/2.
-        </p>
-        <p>
-          <em>Incapacitating:</em> The system affected cannot be used
-          but still be healed.
-        </p>
-        <p>
-          <em>Destroyed:</em> The system affected lost its integrity
-          and cannot be healed.  For living beings this means instant
-          death.
         </p>
         <h5 id="co-ini">Initiative</h5>
         <p>
