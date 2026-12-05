@@ -194,7 +194,7 @@
           dimmov.textContent = Math.round(20 * 2 ** (v / 2)) / 8 + " m/s = " + Math.round(72 * 2 ** (v / 2)) / 8 + " km/h";
           dimtim.textContent = Math.round(100 * 2 ** -v) + " %";
           dimyie.textContent = Math.round(8 * 2 ** v) / 8;
-          dimran.textContent = Math.max(5, Math.round(5 * 2 ** -(10 / 6 * v))) + " m";
+          dimran.textContent = Math.max(5, Math.round(5 * 2 ** -(2 * v))) + " m";
           dimdan.textContent = Math.max(0, Math.min(100, - 20 * v)) + " %";
           dimdam.textContent = Math.round((8/5) ** (2*v) * 10) / 10;
       }

@@ -480,17 +480,13 @@
         <h5 id="co-missile">Missiles</h5>
         <p>
           Count everything within 30 degrees firing arc as a single
-          target with task level 0.  To simplify calculations, weapons
-          list range categories to hit single humans sized targets and
-          Evade is allowed for them.  However, firing into a group
-          uses Aiming and 5-addition.  This increase can be used
-          purposefully and can be quite devastating when firing at
-          advancing troops.  On the other hand, a miss is calculated
-          before the damage calculation applies and even a group hit
-          allows the individual hit to use Evade - but against the
-          &#8220;spread&#8221; roll.  It also follows that for a
-          single target, at double the listed weapon range, the
-          attacker receives a -10.
+          human-sized target with task level 0.  Evade is allowed and
+          firing into a group uses Aiming and 5-addition.  This
+          increase can be used purposefully and can be quite
+          devastating when firing at advancing troops.  On the other
+          hand, a miss is calculated before the damage calculation
+          applies and even a group hit allows the individual hit to
+          use Evade - but against the &#8220;spread&#8221; roll.
         </p>
         <h5 id="co-move">Move</h5>
         <p>
@@ -635,9 +631,7 @@
         </p>
         <div class="explain">
           <p>
-            A melee weapon will have 8 BEP for a weight of 2.5 kg.
-            Every decrease of 1 BEP leads to half of the original
-            weight, the corresponding is true for increases.  Remember
+            A melee (hand) weapon will have 1 BEP per 200g.  Remember
             that a weapon still needs to be controlled during combat.
             This is uncommon for weapons beyond 2kg, as the skill is
             usually not trained on those extreme weapons.  Weapons
@@ -645,9 +639,8 @@
             purposed, e.g. can also be thrown) deal less damage.
           </p>
           <p>
-            Only 1- or 2-handed guns are possible.  BEP equals muzzle
-            velocity (m/s) times slug weight (kg), while BEP
-            equals 9 times the gun weight.
+            Only 1- or 2-handed guns are possible.  BEP equals slug
+            weight (g) and weapon weight per 200g.
           </p>
           <p>
             Energy weapons called <em>Blasters</em> can be customized
@@ -671,7 +664,14 @@
           corresponding 5-addition bonus or penalty.  Penalties for
           distance are in the Range dimension.  That means you take
           the penalty according to dimension range values the distance
-          to a target falls into.
+          to a target falls into. The range penalty can never be
+          negative, i.e. you do not get a bonus below 5m.
+        </p>
+        <p>
+          A penalty for using weapons in close quarters is applied.
+          It is twice the difference between <em>Modifier</em> and
+          distance to the target in meters.  This is effectively
+          applicable only to range weapons.
         </p>
         <div class="explain">
           <p>
@@ -682,7 +682,7 @@
             zero</em> has zero cubic meter volume.
           </p>
           <p>
-            All ranged weapons apply the range modifier to their
+            All ranged weapons apply the <em>Modifier</em> to their
             attack rolls.  Multiple targets must be calculated
             individually.
           </p>
@@ -712,7 +712,7 @@
             <th>Weight</th>
             <th>Hand</th>
             <th>BEP</th>
-            <th>Range Mod.</th>
+            <th>Modifier</th>
             <th>Clip Size</th>
             <th>Slug Weight</th>
             <th>Muzzle</th>
@@ -728,133 +728,143 @@
             <td>-</td>
           </tr>
           <tr>
-            <td>Short Weapon</td>
-            <td>300g</td>
+            <td>Hand Weapon Mk I</td>
+            <td>0.5 kg</td>
+            <td>1</td>
+            <td>2.5</td>
+            <td>0</td>
+            <td>1</td>
+            <td>500 g</td>
+            <td>5 m/s</td>
+          </tr>
+          <tr>
+            <td>Hand Weapon Mk II</td>
+            <td>1.5 kg</td>
+            <td>1</td>
+            <td>7.5</td>
+            <td>0</td>
+            <td>1</td>
+            <td>1.5 kg</td>
+            <td>5 m/s</td>
+          </tr>
+          <tr>
+            <td>Gun Mk I</td>
+            <td>0.5 kg</td>
+            <td>1</td>
+            <td>2.5</td>
+            <td>5</td>
+            <td>20</td>
+            <td>5 g</td>
+            <td>300 m/s</td>
+          </tr>
+          <tr>
+            <td>Gun Mk II</td>
+            <td>1 kg</td>
             <td>1</td>
             <td>5</td>
-            <td>-5</td>
-            <td>-</td>
-            <td>300g</td>
-            <td>6m/s</td>
-          </tr>
-          <tr>
-            <td>Long Weapon</td>
-            <td>1.3kg</td>
-            <td>1</td>
-            <td>7</td>
-            <td>-5</td>
-            <td>-</td>
-            <td>1.3kg</td>
-            <td>6m/s</td>
-          </tr>
-          <tr>
-            <td>Light Gun</td>
-            <td>0.7kg</td>
-            <td>1</td>
-            <td>6</td>
-            <td>+5</td>
+            <td>5</td>
             <td>20</td>
-            <td>10g</td>
-            <td>600m/s</td>
+            <td>10 g</td>
+            <td>600 m/s</td>
           </tr>
           <tr>
-            <td>Heavy Gun</td>
-            <td>2kg</td>
+            <td>Gun Mk III</td>
+            <td>1.5 kg</td>
             <td>1</td>
-            <td>18</td>
-            <td>+8</td>
+            <td>5</td>
             <td>10</td>
-            <td>20g</td>
-            <td>900m/s</td>
-          </tr>
-          <tr>
-            <td>Heavy Gun, redux</td>
-            <td>1.5kg</td>
-            <td>1</td>
-            <td>12</td>
-            <td>+8</td>
-            <td>10</td>
-            <td>20g</td>
-            <td>600m/s</td>
-          </tr>
-          <tr>
-            <td>Light Rifle</td>
-            <td>2.7kg</td>
-            <td>2</td>
-            <td>24</td>
-            <td>+15</td>
-            <td>30</td>
-            <td>17g</td>
-            <td>1440m/s</td>
-          </tr>
-          <tr>
-            <td>Light Rifle, redux</td>
-            <td>2kg</td>
-            <td>2</td>
-            <td>16</td>
-            <td>+15</td>
-            <td>30</td>
-            <td>17g</td>
-            <td>960m/s</td>
-          </tr>
-          <tr>
-            <td>Heavy Rifle</td>
-            <td>4.5kg</td>
-            <td>2</td>
-            <td>40</td>
-            <td>+18</td>
             <td>20</td>
-            <td>30g</td>
-            <td>1330m/s</td>
+            <td>15 g</td>
+            <td>900 m/s</td>
           </tr>
           <tr>
-            <td>Mounted Machine Gun</td>
-            <td>17.5kg</td>
+            <td>Gun Mk IV</td>
+            <td>2 kg</td>
+            <td>1</td>
+            <td>5</td>
+            <td>10</td>
+            <td>20</td>
+            <td>20 g</td>
+            <td>1200 m/s</td>
+          </tr>
+          <tr>
+            <td>Rifle Mk I</td>
+            <td>2.5 kg</td>
             <td>2</td>
-            <td>150</td>
-            <td>+18</td>
-            <td>120</td>
-            <td>100g</td>
+            <td>12.5</td>
+            <td>15</td>
+            <td>20</td>
+            <td>25 g</td>
             <td>1500m/s</td>
           </tr>
           <tr>
+            <td>Rifle Mk II</td>
+            <td>3 kg</td>
+            <td>2</td>
+            <td>15</td>
+            <td>15</td>
+            <td>20</td>
+            <td>30 g</td>
+            <td>1800m/s</td>
+          </tr>
+          <tr>
+            <td>Rifle Mk III</td>
+            <td>4 kg</td>
+            <td>2</td>
+            <td>20</td>
+            <td>20</td>
+            <td>20</td>
+            <td>40 g</td>
+            <td>2400m/s</td>
+          </tr>
+          <tr>
+            <td>Rifle Mk IV</td>
+            <td>4.5 kg</td>
+            <td>2</td>
+            <td>22.5</td>
+            <td>20</td>
+            <td>20</td>
+            <td>45 g</td>
+            <td>2700m/s</td>
+          </tr>
+          <tr>
+            <td>Mounted Machine Gun</td>
+            <td>20kg</td>
+            <td>2</td>
+            <td>100</td>
+            <td>20</td>
+            <td>100</td>
+            <td>200g</td>
+            <td>12000m/s</td>
+          </tr>
+          <tr>
             <td>Carried Grenade Launcher</td>
-            <td>3kg</td>
+            <td>5kg</td>
             <td>2</td>
             <td>50</td>
-            <td>+2</td>
+            <td>5</td>
             <td>1</td>
             <td>500g</td>
             <td>100m/s</td>
           </tr>
           <tr>
-            <td>Energy Blaster Mk I, redux</td>
-            <td>1.3kg</td>
-            <td>2</td>
-            <td>5</td>
-            <td>+12</td>
-            <td>25</td>
-            <td>10g</td>
-            <td>Light</td>
-          </tr>
-          <tr>
             <td>Energy Blaster Mk I</td>
-            <td>2.5kg</td>
+            <td>2.5 kg</td>
             <td>2</td>
             <td>10</td>
-            <td>+18</td>
+            <td>20</td>
             <td>50</td>
-            <td>10g</td>
+            <td>12.5 g</td>
             <td>Light</td>
           </tr>
           <tr>
             <td>Energy Blaster Mk II</td>
-            <td>5kg</td>
+            <td>5 kg</td>
             <td>2</td>
             <td>20</td>
-            <td>+18</td>
+            <td>20</td>
             <td>50</td>
-            <td>20g</td>
+            <td>25 g</td>
             <td>Light</td>
           </tr>
           <tr>
@@ -862,9 +872,9 @@
             <td>10kg</td>
             <td>2</td>
             <td>40</td>
-            <td>+18</td>
+            <td>20</td>
             <td>50</td>
-            <td>40g</td>
+            <td>50 g</td>
             <td>Light</td>
           </tr>
         </table>
